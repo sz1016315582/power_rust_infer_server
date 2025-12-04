@@ -1,0 +1,5 @@
+power_rust_infer_server/target/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/

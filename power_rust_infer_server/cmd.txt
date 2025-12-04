@@ -1,0 +1,3 @@
+python ./scripts/callback_receiver.py
+cargo run
+python ./scripts/test_send_poll.py

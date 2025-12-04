@@ -1,0 +1,24 @@
+[package]
+name = "power_rust_infer_server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# HTTP server
+warp = "0.3"
+# async runtime
+tokio = { version = "1.36", features = ["full"] }
+# JSON (serde)
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+# CLI
+clap = { version = "4.2", features = ["derive"] }
+# HTTP client for forwarding
+reqwest = { version = "0.11", features = ["json", "rustls-tls"] }
+# logging
+tracing = "0.1"
+tracing-subscriber = "0.3"
+# base64 for compatibility (if needed)
+base64 = "0.21"
+# yaml loader for type-mapping (optional)
+serde_yaml = "0.9"
