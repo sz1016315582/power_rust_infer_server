@@ -38,7 +38,7 @@ struct Args {
     type_mapping: String,
 
     /// Label font path (optional)
-    #[arg(long, default_value = "../fonts/SimHei.ttf")]
+    #[arg(long, default_value = "./fonts/SimHei.ttf")]
     label_font: String,
     /// Model path for local model files (optional)
     #[arg(long, default_value = "")]
